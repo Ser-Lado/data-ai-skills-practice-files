@@ -1,0 +1,25 @@
+Date,Seller,Product,Quantity,Unit Price,Sales Point
+2026-10-01,Ana,Banana chips,12,45,Market
+2026-10-02, Ben,Dried fish,5,120,Pier
+2026-10-03,Carla,coconut oil,8,85,Market
+2026-10-05,Dino,Peanut brittle,20,35,Barangay Hall
+2026-10-06,Ana,Woven Mat ,2,250,Market
+2026-10-07,Ben,Banana chips,10,45,Pier
+2026-10-08,Carla,Dried Fish,6,120,Market
+2026-10-09,Dino,Coconut oil,7,85,Pier
+2026-10-09,Dino,Coconut oil,7,85,Pier
+2026-10-10,Ana,Peanut Brittle,15,35,Market
+2026-10-12,Dino,Banana chips,,45,Barangay Hall
+2026-10-13,Ben,Woven mat,1,250,Pier
+2026-10-14,Carla,Banana chip,14,45,Market
+2026-10-15,Ana,Dried fish,4,120,Market
+2026-10-16,Dino,Peanut brittle,180,35,Pier
+2026-10-17,Ben,Coconut oil,9,85,Pier
+2026-10-19,Carla,Woven mat,3 pcs,250,Market
+2026-10-20,Ana,Coconut oil,6,85,Barangay Hall
+2026-10-21,Dino ,Dried fish,5,120,Pier
+2026-10-22,Ben,Peanut brittle,16,35,Market
+2026-10-23,Carla,banana chips,11,45,Barangay Hall
+2026-10-26,Ana,Woven mat,2,250,Barangay Hall
+2026-10-27,Ben,Dried fish,7,,Market
+2026-10-29,Dino,Banana chips,13,45,Pier
